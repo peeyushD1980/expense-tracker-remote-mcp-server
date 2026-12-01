@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Peeyush Dongre", email = "peeyush.dongre@gmail.com" }
 ]
-requires-python = ">=3.15"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "fastmcp>=4.2.6",
 ]
